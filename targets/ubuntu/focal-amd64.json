@@ -1,0 +1,59 @@
+{
+  "id": "ubuntu-focal-amd64",
+  "base": {
+    "distribution": "Ubuntu",
+    "release": "20.04",
+    "codename": "focal",
+    "sourcePocket": "security",
+    "architecture": "amd64"
+  },
+  "source": {
+    "format": "3.0 (quilt)",
+    "version": "1.643-1ubuntu0.1",
+    "publication": "https://archive.ubuntu.com/ubuntu/pool/main/libd/libdbi-perl/libdbi-perl_1.643-1ubuntu0.1.dsc",
+    "publishedAt": "2021-08-04T11:28:25Z",
+    "descriptor": {
+      "name": "libdbi-perl_1.643-1ubuntu0.1.dsc",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libd/libdbi-perl/libdbi-perl_1.643-1ubuntu0.1.dsc",
+      "sha256": "ff0254d339d94ea9b1d11206047acb12f34279268fa5ca5dd4e84e9c82a49682",
+      "bytes": 2336
+    },
+    "files": [
+      {
+        "name": "libdbi-perl_1.643.orig.tar.gz",
+        "role": "upstream-source",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/libd/libdbi-perl/libdbi-perl_1.643.orig.tar.gz",
+        "sha256": "8a2b993db560a2c373c174ee976a51027dd780ec766ae17620c20393d2e836fa",
+        "bytes": 612372
+      },
+      {
+        "name": "libdbi-perl_1.643-1ubuntu0.1.debian.tar.xz",
+        "role": "ubuntu-packaging",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/libd/libdbi-perl/libdbi-perl_1.643-1ubuntu0.1.debian.tar.xz",
+        "sha256": "6a743905d68c55b90f8f5ea3b9ac82af21d7d241391dbdef85c45eefae9f65a4",
+        "bytes": 13948
+      }
+    ],
+    "signatureVerification": {
+      "verified": false,
+      "note": "The signed Ubuntu focal-security and focal-updates source indexes, current and in the 20261025T000000Z snapshot, authenticate the descriptor and archive hashes; the individual .dsc uploader signature was not separately verified."
+    }
+  },
+  "binaryPackages": [
+    "libdbi-perl"
+  ],
+  "changelog": {
+    "distribution": "focal",
+    "urgency": "medium",
+    "maintainer": "GetPatched Maintainers <packages@getpatched.dev>",
+    "date": "Mon, 14 Dec 2026 00:00:00 +0000"
+  },
+  "schemaVersion": 2,
+  "supportedSourceVersions": [
+    "1.643-1ubuntu0.1"
+  ],
+  "packageVersion": "1.643-1ubuntu0.1+getpatched1",
+  "releaseSerial": 1,
+  "patches": [],
+  "status": "ci-baseline"
+}

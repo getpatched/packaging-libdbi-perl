@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 3,
+  "project": {
+    "name": "GetPatched",
+    "repository": "getpatched/packaging-libdbi-perl",
+    "description": "GetPatched recipe for libdbi-perl"
+  },
+  "package": {
+    "source": "libdbi-perl",
+    "description": "Perl Database Interface (DBI), a common interface between Perl programs and database drivers.",
+    "upstreamProject": "DBI",
+    "upstreamRepository": "https://github.com/perl5-dbi/dbi",
+    "copyrightFile": "LICENSES/source-copyright"
+  },
+  "targets": [
+    {
+      "id": "ubuntu-focal-amd64",
+      "file": "targets/ubuntu/focal-amd64.json"
+    }
+  ],
+  "patchMetadata": "patches/metadata.json",
+  "regressionTests": {
+    "fixturesDirectory": "tests/fixtures",
+    "runner": "getpatched/platform:verification/regression.py"
+  },
+  "licensing": {
+    "publicContributionsSpdx": "MIT",
+    "publicContributionsLicenseFile": "LICENSE",
+    "fileLicenses": [],
+    "earlyBinaryLicenseId": null,
+    "earlyBinaryTermsFile": null,
+    "upstreamCopyrightFile": "LICENSES/upstream-COPYING",
+    "upstreamLicenses": "preserve"
+  }
+}
