@@ -16,7 +16,7 @@
       "toolchainInventorySha256": "a496a871d407da7b730f06cf3387d18f80c3897d1c220f633624bab19fb6adef"
     },
     "controlLogSha256": "f9f4230e40b7700ca9dd65202584bf098d7b985e5d44ced4fcdab40380ff15a3",
-    "expires": "",
+    "expires": "2027-01-14",
     "inventory": {
       "runs": [
         {
@@ -4871,8 +4871,8 @@
     "preparedBy": "marktopper",
     "reason": "The unpatched baseline reproduces all 672 stock exceptions. Gofer, AutoProxy, PurePerl and Nano variants skip unsupported features. Other skips depend on optional SQL::Statement or DBIx::ContextualFetch modules, developer test settings, the Math::BigInt guard or the distributor's syslogd exclusion. Upstream marks rt66127 and proxy row counts as TODO. The recipe separately requires 16 core test files without skips, installed DBM operations and ABI, ExampleP and profiling checks. These checks do not cover every omitted feature. Restrict this request to the exact baseline inventory and inputs.",
     "review": "https://github.com/getpatched/packaging-libdbi-perl/pull/1",
-    "reviewed": "",
-    "reviewedBy": "",
+    "reviewed": "2026-12-15",
+    "reviewedBy": "agent:codex",
     "schemaVersion": 1
   }
 ]
