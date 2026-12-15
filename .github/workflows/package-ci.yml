@@ -16,17 +16,19 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
+  statuses: read
 
 jobs:
   package:
     if: ${{ !inputs.drift && !(github.event_name == 'push' && github.event.deleted) }}
-    uses: getpatched/actions/.github/workflows/package-ci.yml@49e78d3eb08b55a4a91eee8a3bc3c9fc82d11aa8
+    uses: getpatched/actions/.github/workflows/package-ci.yml@bca95b20100c49590c046240ee490f05684b2bad
     with:
-      tooling_ref: 49e78d3eb08b55a4a91eee8a3bc3c9fc82d11aa8
+      tooling_ref: bca95b20100c49590c046240ee490f05684b2bad
       paired_scan: true
   drift:
     if: github.event_name == 'schedule' || inputs.drift
-    uses: getpatched/actions/.github/workflows/package-ci.yml@49e78d3eb08b55a4a91eee8a3bc3c9fc82d11aa8
+    uses: getpatched/actions/.github/workflows/package-ci.yml@bca95b20100c49590c046240ee490f05684b2bad
     with:
-      tooling_ref: 49e78d3eb08b55a4a91eee8a3bc3c9fc82d11aa8
+      tooling_ref: bca95b20100c49590c046240ee490f05684b2bad
       drift: true
